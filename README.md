@@ -20,7 +20,13 @@ Push any commit to `main`, then open the **Actions** tab to see the logs.
 Open your repo on GitHub and click the Actions tab.
 Click the latest Basic-GitHub01 run.
 Click the hello job.
-Expand Print greeting. You should see Hello, CI with GitHub Actions!.
+1."Basic-GitHub01.yamlBasic-GitHub01.yaml" 
+  Expand Print greeting. You should see Hello, CI with GitHub Actions!.
+2. "runPyTst-GitHub02.yaml"
+  Run python -m unittest -v test_main.py
+  test_negative_numbers (test_main.TestAdd) ... ok
+  test_positive_numbers (test_main.TestAdd) ... ok
+  test_zero (test_main.TestAdd) ... ok
 
 A green check ✅ means Task 1 is done. Take a screenshot in case you need proof for submission
 
