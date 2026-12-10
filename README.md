@@ -1,2 +1,23 @@
 # ci-github-actions-demo
 Continuous Integration and GitHub Actions Objective:  This assignment will help you practice implementing Continuous Integration (CI) and writing  workflows using GitHub Actions. You will gain hands-on experience with automation, CI  pipelines, and cron scheduling
+
+![Basic-GitHub01](https://github.com/YOUR_USERNAME/ci-github-actions-demo/actions/workflows/Basic-GitHub01.yaml/badge.svg)
+
+A practice project for Continuous Integration (CI) with GitHub Actions.
+
+## Workflows
+
+| File | Trigger | What it does |
+|------|---------|--------------|
+| `Basic-GitHub01.yaml` | Push to `main` | Checks out the code and prints a greeting |
+
+## How to run
+Push any commit to `main`, then open the **Actions** tab to see the logs.
+
+## How to check result 
+Open your repo on GitHub and click the Actions tab.
+Click the latest Basic-GitHub01 run.
+Click the hello job.
+Expand Print greeting. You should see Hello, CI with GitHub Actions!.
+
+A green check ✅ means Task 1 is done. Take a screenshot in case you need proof for submission
