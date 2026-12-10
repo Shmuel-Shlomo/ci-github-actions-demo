@@ -1,3 +1,4 @@
+
 name: runPyTst-GitHub02
 
 on:
@@ -22,4 +23,5 @@ jobs:
      #     pip install -r requirements.txt
 
       - name: Run tests
+        working-directory: running-Tests
         run: python -m unittest -v test_main.py
