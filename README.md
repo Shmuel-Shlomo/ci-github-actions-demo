@@ -1,7 +1,7 @@
 # ci-github-actions-demo
 Continuous Integration and GitHub Actions Objective:  This assignment will help you practice implementing Continuous Integration (CI) and writing  workflows using GitHub Actions. You will gain hands-on experience with automation, CI  pipelines, and cron scheduling
 
-![Basic-GitHub01](https://github.com/YOUR_USERNAME/ci-github-actions-demo/actions/workflows/Basic-GitHub01.yaml/badge.svg)
+![Basic-GitHub01](https://github.com/Shmuel-Shlomo/ci-github-actions-demo/actions/workflows/Basic-GitHub01.yaml/badge.svg)
 
 A practice project for Continuous Integration (CI) with GitHub Actions.
 
