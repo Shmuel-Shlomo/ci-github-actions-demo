@@ -20,9 +20,9 @@ Push any commit to `main`, then open the **Actions** tab to see the logs.
 Open your repo on GitHub and click the Actions tab.
 Click the latest Basic-GitHub01 run.
 Click the hello job.
-1."Basic-GitHub01.yamlBasic-GitHub01.yaml" 
+### 1."Basic-GitHub01.yamlBasic-GitHub01.yaml" 
   Expand Print greeting. You should see Hello, CI with GitHub Actions!.
-2. "runPyTst-GitHub02.yaml"
+### 2. "runPyTst-GitHub02.yaml"
   Run python -m unittest -v test_main.py
   test_negative_numbers (test_main.TestAdd) ... ok
   test_positive_numbers (test_main.TestAdd) ... ok
