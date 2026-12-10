@@ -16,13 +16,10 @@ A practice project for Continuous Integration (CI) with GitHub Actions.
 ## How to run
 Push any commit to `main`, then open the **Actions** tab to see the logs.
 
-## 1. How to check result 
+## How to check result 
 Open your repo on GitHub and click the Actions tab.
 Click the latest Basic-GitHub01 run.
 Click the hello job.
-## 2. Run tests locally
-`python3 -m unittest -v ./running-Tests/test_main.py`
-
 ### 1."Basic-GitHub01.yamlBasic-GitHub01.yaml" 
   Expand Print greeting. You should see Hello, CI with GitHub Actions!.
 ### 2. "runPyTst-GitHub02.yaml"
@@ -32,3 +29,5 @@ Click the hello job.
   test_zero (test_main.TestAdd) ... ok
 
 A green check ✅ means Task 1 is done. Take a screenshot in case you need proof for submission
+
+
