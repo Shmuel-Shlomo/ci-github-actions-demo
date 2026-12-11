@@ -1,17 +1,17 @@
-name: cronSchedule-03
+name: Basic-GitHub01
 
 on:
-  schedule:
-    - cron: "0 0 * * *"   # every day at 00:00 UTC
-  workflow_dispatch:       # lets you run it manually for testing
+  push:
+    branches:
+      - main
 
 jobs:
-  scheduled-build:
+  hello:
     runs-on: ubuntu-latest
 
     steps:
       - name: Check out the code
         uses: actions/checkout@v3
 
-      - name: Print message
-        run: echo "Scheduled build completed successfully!"
+      - name: Print greeting
+        run: echo "Hello, CI with GitHub Actions!"
