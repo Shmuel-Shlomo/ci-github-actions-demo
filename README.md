@@ -6,7 +6,7 @@ Continuous Integration and GitHub Actions Objective:  This assignment will help 
 ![runPyTst-GitHub02](https://github.com/YOUR_USERNAME/ci-github-actions-demo/actions/workflows/runPyTst-GitHub02.yaml/badge.svg)
 ![cronSchedule-03](https://github.com/Shmuel-Shlomo/ci-github-actions-demo/actions/workflows/cronSchedule-03.yaml/badge.svg)
 ![Matrix-Builds-04](https://github.com/Shmuel-Shlomo/ci-github-actions-demo/actions/workflows/Matrix-Builds-04.yaml/badge.svg)
-
+![BonusTask-05](https://github.com/Shmuel-Shlomo/ci-github-actions-demo/actions/workflows/BonusTask-05.yaml/badge.svg)
 
 ## Workflows
 
@@ -16,6 +16,8 @@ Continuous Integration and GitHub Actions Objective:  This assignment will help 
 | `runPyTst-GitHub02.yaml` | Push to `main` | Sets up Python 3.9 and runs the unit tests |
 | `cronSchedule-03.yaml` | Daily at 00:00 UTC, or manual | Checks out the code and prints a success message |
 | `Matrix-Builds-04.yaml` | Push to `main` | Runs the unit tests on Python 3.7, 3.8, 3.9 and 3.10 |
+| `BonusTask-05.yaml` | Manual | Runs the unit tests on a self-hosted runner |
+
 ## How to run
 Push any commit to `main`, then open the **Actions** tab to see the logs.
 
@@ -42,6 +44,11 @@ Scheduled build completed successfully!
 2. You should see four jobs, one for each Python version.
 3. Open each job and expand **Run tests**. Each should end with `OK`.
    This workflow uses `ubuntu-22.04` because Python 3.7 is not available on newer runners.
+### 5. BonusTask-05.yaml (self-hosted runner)
+
+1. Start the runner with `./run.sh`.
+2. In the **Actions** tab, select **BonusTask-05** and click **Run workflow**.
+3. Open the **self-hosted-test** job. **Run tests** should end with `OK`.
 
 A green check ✅ means Task 1 is done. Take a screenshot in case you need proof for submission
 

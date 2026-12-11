@@ -1,0 +1,21 @@
+name: BonusTask-05
+
+on:
+  workflow_dispatch:   # manual run only
+
+jobs:
+  self-hosted-test:
+    runs-on: self-hosted
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v3
+
+      - name: Show where the job runs
+        run: |
+          hostname
+          python3 --version
+
+      - name: Run tests
+        working-directory: running-Tests
+        run: python3 -m unittest -v test_main.py
